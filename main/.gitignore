@@ -13,7 +13,7 @@ logs/
 *.log
 
 # Google Sheets credentials
-main/server/credentials/*.json
+server/credentials/*.json
 
 # Build outputs
 build/
@@ -37,4 +37,4 @@ coverage/
 
 !main/server/package.json
 
-main/server/credentials/*.json
+server/credentials/*.json
